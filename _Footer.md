@@ -1,1 +1,1 @@
-_> **Don't try to be a man, Try to be a human being.**_
+_**Don't try to be a man, Try to be a human being.**_
