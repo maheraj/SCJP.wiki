@@ -24,7 +24,7 @@ public class Quiz1 {
 ```
 Answer:?
 
-### Quiz1: Collection and Data Type
+### Quiz2: Collection and Data Type
 ```java
 public class Quiz2 {
     public static void process() {
