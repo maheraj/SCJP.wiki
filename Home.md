@@ -23,3 +23,18 @@ public class Quiz1 {
 
 ```
 Answer:?
+
+### Quiz1: Collection and Data Type
+```java
+public class Quiz2 {
+    public static void process() {
+        Set<Short> set = new HashSet<>();
+        for (short i = 0; i < 10; i++) {
+            set.add(i);
+            set.remove(i - 1);
+        }
+        System.out.println(set.size());
+    }
+}
+```
+Answer:?
